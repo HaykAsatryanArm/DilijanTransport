@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multilingual Image Site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="language-select" id="languageSelect">
+    <h2>Select Language / Ընտրեք լեզուն / Выберите язык</h2>
+    <div class="buttons">
+      <button onclick="chooseLanguage('arm')">Հայերեն</button>
+      <button onclick="chooseLanguage('rus')">Русский</button>
+      <button onclick="chooseLanguage('eng')">English</button>
+    </div>
+  </div>
+
+  <div class="image-section hidden" id="imageSection">
+    <button class="back-btn" onclick="goBack()">← Change Language</button>
+    <div class="images">
+      <img id="img1" src="" alt="Image 1" onclick="openImage(this)">
+      <img id="img2" src="" alt="Image 2" onclick="openImage(this)">
+    </div>
+  </div>
+
+  <!-- Lightbox overlay (hidden by default) -->
+  <div id="lightbox" class="lightbox hidden" style="display: none;">
+    <img id="lightboxImage" src="" alt="Enlarged view">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
